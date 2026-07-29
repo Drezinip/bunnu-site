@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bunnu · Cultura de Café</title>
+  <meta name="description" content="Experiencias inspiradas en el café de especialidad desde su origen, tradiciones e innovaciones.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=2">
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#inicio" class="nav__logo">
+        <span class="nav__logo-mark">ቡና</span>
+        <span class="nav__logo-text">BUNNU</span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#origen" data-i18n="nav.origin"></a>
+        <a href="#historia" data-i18n="nav.story"></a>
+        <a href="#productos" data-i18n="nav.products"></a>
+        <a href="#depoimentos" data-i18n="nav.testimonials"></a>
+        <a href="#educacion" data-i18n="nav.education"></a>
+        <a href="#contacto" data-i18n="nav.contact"></a>
+      </nav>
+      <div class="nav__actions">
+        <div class="lang" id="langSwitcher">
+          <button class="lang__btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false">
+            <span id="langCurrent">ES</span>
+            <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
+          <ul class="lang__menu" id="langMenu" role="listbox"></ul>
+        </div>
+        <button class="nav__burger" id="burger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__pattern" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <p class="hero__eyebrow reveal" data-i18n="hero.eyebrow"></p>
+        <h1 class="hero__title reveal">
+          <span data-i18n="hero.title1"></span><br>
+          <em data-i18n="hero.title2"></em>
+        </h1>
+        <p class="hero__sub reveal" data-i18n="hero.sub"></p>
+        <div class="hero__cta reveal">
+          <a href="#productos" class="btn btn--primary" data-i18n="hero.cta1"></a>
+          <a href="#origen" class="btn btn--ghost" data-i18n="hero.cta2"></a>
+        </div>
+      </div>
+      <div class="hero__visual reveal" aria-hidden="true">
+        <div class="hero__cup">
+          <div class="cup-steam"><span></span><span></span><span></span></div>
+          <div class="cup-body">☕</div>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true"><span></span></div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ============ ORIGEN DEL NOMBRE ============ -->
+    <section class="origin section" id="origen">
+      <div class="section__inner origin__grid">
+        <div class="origin__symbol reveal">
+          <span class="origin__amharic">ቡና</span>
+          <span class="origin__pron">« buna »</span>
+        </div>
+        <div class="origin__text">
+          <p class="section__eyebrow reveal" data-i18n="origin.eyebrow"></p>
+          <h2 class="section__title reveal" data-i18n="origin.title"></h2>
+          <p class="reveal" data-i18n="origin.p1"></p>
+          <p class="reveal" data-i18n="origin.p2"></p>
+          <blockquote class="origin__quote reveal" data-i18n="origin.quote"></blockquote>
+        </div>
+      </div>
+      <div class="section__inner origin__facts">
+        <article class="fact reveal">
+          <span class="fact__icon">🐐</span>
+          <h3 data-i18n="origin.f1t"></h3>
+          <p data-i18n="origin.f1p"></p>
+        </article>
+        <article class="fact reveal">
+          <span class="fact__icon">🏺</span>
+          <h3 data-i18n="origin.f2t"></h3>
+          <p data-i18n="origin.f2p"></p>
+        </article>
+        <article class="fact reveal">
+          <span class="fact__icon">🌍</span>
+          <h3 data-i18n="origin.f3t"></h3>
+          <p data-i18n="origin.f3p"></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ JORNADA DO GRÃO / MAPA ============ -->
+    <section class="journey section section--tinted" id="jornada">
+      <div class="section__inner">
+        <p class="section__eyebrow reveal" data-i18n="journey.eyebrow"></p>
+        <h2 class="section__title reveal" data-i18n="journey.title"></h2>
+        <p class="section__lead reveal" data-i18n="journey.lead"></p>
+        <div class="journey__map reveal" role="img" aria-label="Kaffa → Mocha → Brasil → Paraguay">
+          <svg viewBox="0 0 900 470" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- América do Sul -->
+            <path class="journey__land" d="M158,128 C130,146 112,186 116,228 C119,262 130,296 150,338 C164,368 182,404 198,416 C212,424 224,404 227,376 C233,338 244,306 238,274 C258,246 252,204 230,186 C210,164 184,112 158,128 Z"/>
+            <!-- África -->
+            <path class="journey__land" d="M420,86 C458,64 516,62 552,84 C574,96 588,116 598,138 C606,154 600,168 588,176 C596,200 584,226 566,244 C556,282 540,316 516,336 C498,350 480,344 470,322 C452,300 436,270 428,238 C412,212 404,180 410,150 C404,122 408,98 420,86 Z"/>
+            <!-- Península Arábica -->
+            <path class="journey__land" d="M604,96 C626,88 650,94 658,110 C664,124 656,142 644,154 C632,166 616,170 606,162 C598,148 596,110 604,96 Z"/>
+            <!-- Rota -->
+            <path class="journey__route" d="M545,205 Q570,185 612,150 C560,60 340,60 226,220 Q206,280 214,330"/>
+            <!-- Paradas -->
+            <g class="journey__stop journey__stop--1">
+              <rect x="537" y="197" width="16" height="16" rx="3" transform="rotate(45 545 205)"/>
+              <circle class="journey__pulse" cx="545" cy="205" r="8"/>
+              <text x="560" y="228" class="journey__label" data-i18n="journey.s1t"></text>
+              <text x="560" y="246" class="journey__year">~850</text>
+            </g>
+            <g class="journey__stop journey__stop--2">
+              <rect x="604" y="142" width="16" height="16" rx="3" transform="rotate(45 612 150)"/>
+              <circle class="journey__pulse" cx="612" cy="150" r="8"/>
+              <text x="632" y="146" class="journey__label" data-i18n="journey.s2t"></text>
+              <text x="632" y="164" class="journey__year">1450</text>
+            </g>
+            <g class="journey__stop journey__stop--3">
+              <rect x="218" y="212" width="16" height="16" rx="3" transform="rotate(45 226 220)"/>
+              <circle class="journey__pulse" cx="226" cy="220" r="8"/>
+              <text x="246" y="212" class="journey__label" data-i18n="journey.s3t"></text>
+              <text x="246" y="230" class="journey__year">1727</text>
+            </g>
+            <g class="journey__stop journey__stop--4">
+              <rect x="206" y="322" width="16" height="16" rx="3" transform="rotate(45 214 330)"/>
+              <circle class="journey__pulse" cx="214" cy="330" r="8"/>
+              <text x="234" y="330" class="journey__label" data-i18n="journey.s4t"></text>
+              <text x="234" y="348" class="journey__year">2017</text>
+            </g>
+          </svg>
+        </div>
+        <div class="journey__legend">
+          <article class="journey__step reveal">
+            <span class="journey__num">01</span>
+            <h3 data-i18n="journey.s1t"></h3>
+            <p data-i18n="journey.s1p"></p>
+          </article>
+          <article class="journey__step reveal">
+            <span class="journey__num">02</span>
+            <h3 data-i18n="journey.s2t"></h3>
+            <p data-i18n="journey.s2p"></p>
+          </article>
+          <article class="journey__step reveal">
+            <span class="journey__num">03</span>
+            <h3 data-i18n="journey.s3t"></h3>
+            <p data-i18n="journey.s3p"></p>
+          </article>
+          <article class="journey__step reveal">
+            <span class="journey__num">04</span>
+            <h3 data-i18n="journey.s4t"></h3>
+            <p data-i18n="journey.s4p"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ============ HISTORIA / TIMELINE ============ -->
+    <section class="story section section--dark" id="historia">
+      <div class="section__inner">
+        <p class="section__eyebrow reveal" data-i18n="story.eyebrow"></p>
+        <h2 class="section__title reveal" data-i18n="story.title"></h2>
+        <div class="timeline">
+          <article class="timeline__item reveal">
+            <span class="timeline__year">2016</span>
+            <h3 data-i18n="story.y2016t"></h3>
+            <p data-i18n="story.y2016p"></p>
+          </article>
+          <article class="timeline__item reveal">
+            <span class="timeline__year">2017</span>
+            <h3 data-i18n="story.y2017t"></h3>
+            <p data-i18n="story.y2017p"></p>
+          </article>
+          <article class="timeline__item reveal">
+            <span class="timeline__year">2020</span>
+            <h3 data-i18n="story.y2020t"></h3>
+            <p data-i18n="story.y2020p"></p>
+          </article>
+          <article class="timeline__item reveal">
+            <span class="timeline__year">2025</span>
+            <h3 data-i18n="story.y2025t"></h3>
+            <p data-i18n="story.y2025p"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FUNDADOR ============ -->
+    <section class="founder section" id="fundador">
+      <div class="section__inner founder__grid">
+        <div class="founder__photo reveal">
+          <img src="assets/img/fundador.jpg" alt="Wellington Nunes"
+               onerror="this.closest('.founder__photo').classList.add('is-missing')">
+          <span class="founder__monogram" aria-hidden="true">WN</span>
+        </div>
+        <div class="founder__text">
+          <p class="section__eyebrow reveal" data-i18n="founder.eyebrow"></p>
+          <h2 class="section__title reveal">Wellington Nunes</h2>
+          <p class="founder__role reveal" data-i18n="founder.role"></p>
+          <p class="reveal" data-i18n="founder.p1"></p>
+          <p class="reveal" data-i18n="founder.p2"></p>
+          <blockquote class="origin__quote reveal" data-i18n="founder.quote"></blockquote>
+          <a class="founder__ig reveal" href="https://www.instagram.com/wellnunes01/" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg>
+            @wellnunes01
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ============ PRODUCTOS ============ -->
+    <section class="products section" id="productos">
+      <div class="section__inner">
+        <p class="section__eyebrow reveal" data-i18n="products.eyebrow"></p>
+        <h2 class="section__title reveal" data-i18n="products.title"></h2>
+        <p class="section__lead reveal" data-i18n="products.lead"></p>
+        <div class="products__grid">
+          <article class="card card--featured reveal">
+            <div class="card__badge" data-i18n="products.badge"></div>
+            <div class="card__img card__img--drip" aria-hidden="true">
+              <svg viewBox="0 0 120 120" fill="none"><rect x="25" y="30" width="70" height="60" rx="6" stroke="currentColor" stroke-width="3"/><path d="M40 30v-8h40v8" stroke="currentColor" stroke-width="3"/><path d="M25 60h-8M95 60h8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M45 45h30M45 55h30M45 65h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity=".5"/></svg>
+            </div>
+            <h3 data-i18n="products.dripT"></h3>
+            <p data-i18n="products.dripP"></p>
+            <a href="#contacto" class="card__link" data-i18n="products.cta"></a>
+          </article>
+          <article class="card reveal">
+            <div class="card__img" aria-hidden="true">
+              <svg viewBox="0 0 120 120" fill="none"><path d="M38 35c0-6 5-10 22-10s22 4 22 10l-4 55c0 5-8 8-18 8s-18-3-18-8l-4-55z" stroke="currentColor" stroke-width="3"/><path d="M38 35c6 4 38 4 44 0" stroke="currentColor" stroke-width="2.5"/><text x="60" y="70" text-anchor="middle" font-size="16" fill="currentColor" font-family="serif">250g</text></svg>
+            </div>
+            <h3 data-i18n="products.bagT"></h3>
+            <p data-i18n="products.bagP"></p>
+            <a href="#contacto" class="card__link" data-i18n="products.cta"></a>
+          </article>
+          <article class="card reveal">
+            <div class="card__img" aria-hidden="true">
+              <svg viewBox="0 0 120 120" fill="none"><path d="M32 32c0-7 6-12 28-12s28 5 28 12l-5 62c0 6-10 9-23 9s-23-3-23-9l-5-62z" stroke="currentColor" stroke-width="3"/><path d="M32 32c8 5 48 5 56 0" stroke="currentColor" stroke-width="2.5"/><text x="60" y="72" text-anchor="middle" font-size="16" fill="currentColor" font-family="serif">1kg</text></svg>
+            </div>
+            <h3 data-i18n="products.kgT"></h3>
+            <p data-i18n="products.kgP"></p>
+            <a href="#contacto" class="card__link" data-i18n="products.cta"></a>
+          </article>
+          <article class="card reveal">
+            <div class="card__img" aria-hidden="true">
+              <svg viewBox="0 0 120 120" fill="none"><rect x="20" y="40" width="80" height="50" rx="6" stroke="currentColor" stroke-width="3"/><path d="M20 55h80" stroke="currentColor" stroke-width="2.5"/><path d="M45 40v-10a6 6 0 016-6h18a6 6 0 016 6v10" stroke="currentColor" stroke-width="3"/><circle cx="60" cy="72" r="7" stroke="currentColor" stroke-width="2.5"/></svg>
+            </div>
+            <h3 data-i18n="products.b2bT"></h3>
+            <p data-i18n="products.b2bP"></p>
+            <a href="#contacto" class="card__link" data-i18n="products.cta"></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ============ DEPOIMENTOS ============ -->
+    <section class="testi section section--tinted" id="depoimentos">
+      <div class="section__inner">
+        <p class="section__eyebrow reveal" data-i18n="testi.eyebrow"></p>
+        <h2 class="section__title reveal" data-i18n="testi.title"></h2>
+        <p class="section__lead reveal" data-i18n="testi.lead"></p>
+        <!-- EXEMPLOS — substituir por depoimentos reais de clientes -->
+        <div class="testi__grid">
+          <figure class="testi__card reveal">
+            <blockquote data-i18n="testi.q1"></blockquote>
+            <figcaption>
+              <span class="testi__avatar" aria-hidden="true">M</span>
+              <div>
+                <strong data-i18n="testi.a1"></strong>
+                <small data-i18n="testi.l1"></small>
+              </div>
+            </figcaption>
+          </figure>
+          <figure class="testi__card reveal">
+            <blockquote data-i18n="testi.q2"></blockquote>
+            <figcaption>
+              <span class="testi__avatar" aria-hidden="true">C</span>
+              <div>
+                <strong data-i18n="testi.a2"></strong>
+                <small data-i18n="testi.l2"></small>
+              </div>
+            </figcaption>
+          </figure>
+          <figure class="testi__card reveal">
+            <blockquote data-i18n="testi.q3"></blockquote>
+            <figcaption>
+              <span class="testi__avatar" aria-hidden="true">A</span>
+              <div>
+                <strong data-i18n="testi.a3"></strong>
+                <small data-i18n="testi.l3"></small>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="testi__videos">
+          <a href="#" class="testi__video reveal" data-integration="video-1" aria-label="Video">
+            <span class="testi__play" aria-hidden="true"></span>
+            <span class="testi__video-label" data-i18n="testi.videoSoon"></span>
+          </a>
+          <a href="#" class="testi__video reveal" data-integration="video-2" aria-label="Video">
+            <span class="testi__play" aria-hidden="true"></span>
+            <span class="testi__video-label" data-i18n="testi.videoSoon"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ============ EDUCAÇÃO ============ -->
+    <section class="edu section" id="educacion">
+      <div class="section__inner">
+        <p class="section__eyebrow reveal" data-i18n="edu.eyebrow"></p>
+        <h2 class="section__title reveal" data-i18n="edu.title"></h2>
+        <p class="section__lead reveal" data-i18n="edu.lead"></p>
+        <div class="edu__grid">
+          <article class="card reveal">
+            <div class="card__img" aria-hidden="true">
+              <svg viewBox="0 0 120 120" fill="none"><path d="M30 35h60l-22 34v26h-16V69L30 35z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M40 22h40" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M52 95h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+            </div>
+            <h3 data-i18n="edu.c1t"></h3>
+            <p data-i18n="edu.c1p"></p>
+          </article>
+          <article class="card reveal">
+            <div class="card__img" aria-hidden="true">
+              <svg viewBox="0 0 120 120" fill="none"><path d="M28 30a8 8 0 018-8h48a8 8 0 018 8v60a8 8 0 01-8 8H36a8 8 0 01-8-8V30z" stroke="currentColor" stroke-width="3"/><path d="M60 22v76" stroke="currentColor" stroke-width="3"/><path d="M40 42h10M40 56h10M70 42h10M70 56h10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3 data-i18n="edu.c2t"></h3>
+            <p data-i18n="edu.c2p"></p>
+          </article>
+          <article class="card reveal">
+            <div class="card__img" aria-hidden="true">
+              <svg viewBox="0 0 120 120" fill="none"><ellipse cx="60" cy="60" rx="26" ry="36" stroke="currentColor" stroke-width="3"/><path d="M60 30c10 12 10 48 0 60" stroke="currentColor" stroke-width="2.5"/><path d="M60 30c-10 12-10 48 0 60" stroke="currentColor" stroke-width="2.5"/></svg>
+            </div>
+            <h3 data-i18n="edu.c3t"></h3>
+            <p data-i18n="edu.c3p"></p>
+          </article>
+          <article class="card card--featured reveal">
+            <div class="card__img" aria-hidden="true">
+              <svg viewBox="0 0 120 120" fill="none"><circle cx="45" cy="45" r="12" stroke="currentColor" stroke-width="3"/><circle cx="78" cy="50" r="9" stroke="currentColor" stroke-width="3"/><path d="M24 88c2-14 10-22 21-22s19 8 21 22" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M68 84c2-10 8-16 15-16s12 6 14 16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+            </div>
+            <h3 data-i18n="edu.c4t"></h3>
+            <p data-i18n="edu.c4p"></p>
+            <a href="https://www.instagram.com/cafebunnu/" target="_blank" rel="noopener" class="card__link" data-i18n="edu.cta"></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ============ BUNNU + SALUD ============ -->
+    <section class="health section section--tinted" id="salud">
+      <div class="section__inner health__grid">
+        <div>
+          <p class="section__eyebrow reveal" data-i18n="health.eyebrow"></p>
+          <h2 class="section__title reveal" data-i18n="health.title"></h2>
+          <p class="reveal" data-i18n="health.p1"></p>
+          <ul class="health__list">
+            <li class="reveal" data-i18n="health.li1"></li>
+            <li class="reveal" data-i18n="health.li2"></li>
+            <li class="reveal" data-i18n="health.li3"></li>
+          </ul>
+        </div>
+        <div class="health__visual reveal" aria-hidden="true">
+          <div class="health__circle">
+            <span class="health__leaf">🌱</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <!-- ============ COMUNIDAD / INSTAGRAM ============ -->
+    <section class="community section" id="comunidad">
+      <div class="section__inner">
+        <p class="section__eyebrow reveal" data-i18n="community.eyebrow"></p>
+        <h2 class="section__title reveal" data-i18n="community.title"></h2>
+        <p class="section__lead reveal" data-i18n="community.lead"></p>
+        <a class="community__handle reveal" href="https://www.instagram.com/cafebunnu/" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg>
+          @cafebunnu
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO / CTA FINAL ============ -->
+    <section class="contact section section--dark" id="contacto">
+      <div class="contact__pattern" aria-hidden="true"></div>
+      <div class="section__inner contact__inner">
+        <h2 class="contact__title reveal" data-i18n="contact.title"></h2>
+        <p class="contact__lead reveal" data-i18n="contact.lead"></p>
+        <div class="contact__actions reveal">
+          <a href="#" class="btn btn--primary btn--lg" data-integration="whatsapp" data-i18n="contact.cta"></a>
+          <a href="https://www.instagram.com/cafebunnu/" target="_blank" rel="noopener" class="btn btn--ghost btn--lg" data-i18n="contact.ig"></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">BUNNU</span>
+        <span class="footer__tag" data-i18n="footer.tag"></span>
+      </div>
+      <p class="footer__copy">© 2026 Bunnu · <span data-i18n="footer.rights"></span></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/lang/es.js?v=2"></script>
+  <script src="assets/js/lang/pt.js?v=2"></script>
+  <script src="assets/js/lang/en.js?v=2"></script>
+  <script src="assets/js/lang/fr.js?v=2"></script>
+  <script src="assets/js/lang/de.js?v=2"></script>
+  <script src="assets/js/lang/it.js?v=2"></script>
+  <script src="assets/js/lang/zh.js?v=2"></script>
+  <script src="assets/js/lang/ja.js?v=2"></script>
+  <script src="assets/js/lang/ko.js?v=2"></script>
+  <script src="assets/js/lang/ar.js?v=2"></script>
+  <script src="assets/js/lang/am.js?v=2"></script>
+  <script src="assets/js/i18n.js?v=2"></script>
+  <script src="assets/js/main.js?v=2"></script>
+</body>
+</html>
